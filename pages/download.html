@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download — Astra</title>
+  <meta name="description" content="Get Astra — the open source AI voice assistant for macOS. Free to download and use." />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+
+<nav>
+  <a class="nav-logo" href="../index.html">ASTRA</a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="features.html">Features</a></li>
+    <li><a href="download.html" class="active">Download</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<section style="padding-top:8rem;">
+  <div class="container">
+    <p class="section-label">Get Astra</p>
+    <h2 class="section-title">Free. Open Source.<br>Ready in minutes.</h2>
+    <p class="section-sub">Astra runs entirely on your Mac. No subscription, no cloud account required — just Python and a free Gemini API key.</p>
+
+    <!-- Download buttons -->
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem;">
+      <a class="btn btn-primary" href="https://github.com/mysticnight18/astra-ai-assistant" target="_blank">
+        ↓ &nbsp;Download from GitHub
+      </a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/ishant-jain-23a644255/" target="_blank">
+        Follow on LinkedIn
+      </a>
+    </div>
+
+    <!-- System requirements -->
+    <div class="download-card">
+      <h3>System Requirements</h3>
+      <p>Make sure your machine meets these before installing.</p>
+      <ul class="requirements">
+        <li>macOS 12 Monterey or later</li>
+        <li>Python 3.10 or later (3.14 recommended via Homebrew)</li>
+        <li>4 GB RAM minimum</li>
+        <li>Internet connection for AI features and web search</li>
+        <li>Microphone access (built-in or external)</li>
+        <li>Free Google AI Studio account for Gemini API key</li>
+      </ul>
+    </div>
+
+    <!-- Setup steps -->
+    <div class="download-card">
+      <h3>Setup Guide</h3>
+      <p>From download to first voice command in under 10 minutes.</p>
+      <ol class="setup-steps">
+        <li>
+          <div class="step-text">
+            <strong>Clone the repository</strong>
+            <span>Run <code>git clone https://github.com/yourusername/astra</code> in your terminal and navigate into the folder.</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-text">
+            <strong>Install dependencies</strong>
+            <span>Run <code>pip3 install -r requirements.txt --break-system-packages</code> to install all required Python packages.</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-text">
+            <strong>Get your Gemini API key</strong>
+            <span>Go to <a href="https://aistudio.google.com" target="_blank" style="color:var(--cyan)">aistudio.google.com</a>, create a free account, and generate an API key. It's free.</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-text">
+            <strong>Add your API key</strong>
+            <span>Open <code>astra.py</code> and paste your key into the <code>GEMINI_API_KEYS</code> list at the top of the file.</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-text">
+            <strong>Launch Astra</strong>
+            <span>Run <code>python3 astra.py</code>. The ◉ icon will appear in your menu bar and Astra will start listening for "Hey Jarvis".</span>
+          </div>
+        </li>
+        <li>
+          <div class="step-text">
+            <strong>Enroll your voice (optional)</strong>
+            <span>Say "Hey Jarvis, enroll my voice" to set up voice authentication. Astra will record 8 seconds of your voice and only respond to you from then on.</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- Troubleshooting note -->
+    <div class="download-card" style="border-color:rgba(110,0,255,0.3);">
+      <h3>Common Issues</h3>
+      <p style="margin-bottom:0;">If Astra says "AI brain not connected", check that your Gemini API key is correctly pasted and that you have an active internet connection. If the wake word isn't triggering, ensure your microphone has permission in System Settings → Privacy & Security → Microphone. For Cmd+Shift+A typed input, grant Accessibility permission when macOS prompts you.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built by <a href="about.html">Ishant</a> · <a href="https://github.com/mysticnight18/astra-ai-assistant" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/ishant-jain-23a644255/" target="_blank">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

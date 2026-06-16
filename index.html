@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astra — Your Personal AI Voice Assistant</title>
+  <meta name="description" content="Astra is an open-source AI voice assistant for macOS. Control your Mac, send messages, search the web, and more — all by voice." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+
+<nav>
+  <a class="nav-logo" href="index.html">ASTRA</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="pages/features.html">Features</a></li>
+    <li><a href="pages/download.html">Download</a></li>
+    <li><a href="pages/about.html">About</a></li>
+  </ul>
+</nav>
+
+<!-- ── Hero ─────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-grid-line"></div>
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-left">
+        <p class="hero-eyebrow">Open Source · macOS · AI-Powered</p>
+        <h1 class="hero-title">
+          Meet<br><span>Astra</span>
+        </h1>
+        <p class="hero-tagline">
+          Your Personal AI Voice Assistant — built for the future, running on your Mac right now.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="pages/download.html">Get Astra</a>
+          <a class="btn btn-outline" href="pages/features.html">See Features</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">20+</div>
+            <div class="stat-label">Voice Commands</div>
+          </div>
+          <div>
+            <div class="stat-num">4</div>
+            <div class="stat-label">Voice Profiles</div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Free & Open Source</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signature pulse ring -->
+      <div class="pulse-ring-wrap">
+        <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="coreGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"   stop-color="#0a1628" />
+              <stop offset="100%" stop-color="#040812" />
+            </radialGradient>
+            <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%"   stop-color="#00e5ff" />
+              <stop offset="100%" stop-color="#6e00ff" />
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="3" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- Outer decorative rings -->
+          <circle cx="210" cy="210" r="195" fill="none" stroke="#1a2a4a" stroke-width="1" stroke-dasharray="4 8"/>
+          <circle cx="210" cy="210" r="170" fill="none" stroke="#1a2a4a" stroke-width="0.5"/>
+
+          <!-- Animated arc outer -->
+          <path class="ring-arc-outer"
+            d="M210,40 A170,170 0 0,1 345,295"
+            filter="url(#glow)"/>
+
+          <!-- Animated arc inner -->
+          <path class="ring-arc-inner"
+            d="M210,75 A135,135 0 0,0 100,310"
+            />
+
+          <!-- Core circle -->
+          <circle cx="210" cy="210" r="130" fill="url(#coreGrad)" stroke="#1a2a4a" stroke-width="1.5"/>
+
+          <!-- Inner glow ring -->
+          <circle cx="210" cy="210" r="128" fill="none" stroke="url(#arcGrad)" stroke-width="0.5" opacity="0.4"/>
+
+          <!-- Pulse dots on outer ring -->
+          <circle class="ring-dot" cx="210" cy="40"  r="4" filter="url(#glow)"/>
+          <circle class="ring-dot" cx="345" cy="295" r="3" filter="url(#glow)" style="animation-delay:0.7s"/>
+          <circle class="ring-dot" cx="75"  cy="295" r="3" filter="url(#glow)" style="animation-delay:1.4s"/>
+
+          <!-- Centre text -->
+          <text class="ring-label"    x="210" y="200">ASTRA</text>
+          <text class="ring-sublabel" x="210" y="225" letter-spacing="8">AI CORE</text>
+          <text class="ring-status"   x="210" y="248">● ONLINE</text>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── Feature highlights ────────────────────────────────── -->
+<section>
+  <div class="container">
+    <p class="section-label">Capabilities</p>
+    <h2 class="section-title">Everything you can do<br>with just your voice</h2>
+    <p class="section-sub">Astra understands natural language, remembers context, and integrates with the apps you already use.</p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🎙️</div>
+        <div class="feature-name">Always Listening</div>
+        <p class="feature-desc">Wake Astra with "Hey Jarvis" at any time. Powered by OpenWakeWord with voice authentication so only you can trigger it.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌐</div>
+        <div class="feature-name">Live Web Search</div>
+        <p class="feature-desc">Ask for movie reviews, news, prices, or match scores. Astra searches the web in real time and reads you the answer.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <div class="feature-name">WhatsApp & iMessage</div>
+        <p class="feature-desc">Send messages hands-free. Just say who and what, and Astra handles the rest.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎵</div>
+        <div class="feature-name">Spotify Control</div>
+        <p class="feature-desc">Play songs, pause, skip, adjust volume — full Spotify control by voice with smart state detection.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧠</div>
+        <div class="feature-name">Persistent Memory</div>
+        <p class="feature-desc">Astra remembers facts, preferences, and context across sessions so every conversation feels natural.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⏱️</div>
+        <div class="feature-name">Pomodoro & Reminders</div>
+        <p class="feature-desc">Built-in focus timer, voice reminders, and workspace modes to keep you productive throughout your day.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:2.5rem;">
+      <a class="btn btn-outline" href="pages/features.html">View all features →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── CTA banner ────────────────────────────────────────── -->
+<section>
+  <div class="container" style="text-align:center;">
+    <p class="section-label" style="justify-content:center;display:flex;">Get Started</p>
+    <h2 class="section-title" style="max-width:520px;margin:0 auto 1rem;">Ready to meet your<br>personal AI assistant?</h2>
+    <p class="section-sub" style="margin:0 auto 2.5rem;">Free, open source, and running entirely on your Mac. No subscriptions. No cloud lock-in.</p>
+    <a class="btn btn-primary" href="pages/download.html">Download Astra</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built by <a href="pages/about.html">Ishant</a> · <a href="https://github.com/mysticnight18/astra-ai-assistant" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/ishant-jain-23a644255/" target="_blank">LinkedIn</a></p>
+    <p style="margin-top:0.5rem;font-size:0.78rem;">Astra is open source and free to use.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

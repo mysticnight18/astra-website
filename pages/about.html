@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Astra</title>
+  <meta name="description" content="The story behind Astra — built by a student in Mumbai who wanted a real Jarvis." />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+
+<nav>
+  <a class="nav-logo" href="../index.html">ASTRA</a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="features.html">Features</a></li>
+    <li><a href="download.html">Download</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+  </ul>
+</nav>
+
+<section style="padding-top:8rem;">
+  <div class="container">
+    <p class="section-label">The story</p>
+    <h2 class="section-title">Built by a student.<br>Built for everyone.</h2>
+
+    <div class="about-grid" style="margin-top:3rem;">
+
+      <div class="about-text">
+        <p>
+          My name is <strong>Ishant</strong>, and I'm a student from Mumbai. I built Astra because I wanted something like Jarvis from Iron Man — a voice assistant that actually works the way you'd expect it to, not a corporate product with a hundred limitations and a monthly fee.
+        </p>
+        <p>
+          What started as a simple wake-word experiment turned into a full macOS voice assistant with persistent memory, live web search, WhatsApp integration, Spotify control, voice authentication, and more — all running locally on my MacBook.
+        </p>
+        <p>
+          Astra is my <strong>first major project</strong>. Every feature was built iteratively, tested in real daily use, and refined until it felt right. It's not perfect, but it's genuinely useful — and that was always the goal.
+        </p>
+        <p>
+          I'm making it open source so anyone who wants a voice assistant that respects their privacy, runs on their own machine, and doesn't cost a subscription can have one.
+        </p>
+
+        <div style="margin-top:2rem;">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/ishant-jain-23a644255/" target="_blank" style="margin-right:1rem;">Connect on LinkedIn</a>
+          <a class="btn btn-outline" href="https://github.com/mysticnight18/astra-ai-assistant" target="_blank">View on GitHub</a>
+        </div>
+
+        <div style="margin-top:2.5rem;">
+          <p class="section-label" style="margin-bottom:1rem;">Tech Stack</p>
+          <div class="tech-stack">
+            <span class="tech-tag">Python 3.14</span>
+            <span class="tech-tag">Gemini 2.5 Flash</span>
+            <span class="tech-tag">OpenWakeWord</span>
+            <span class="tech-tag">SpeechRecognition</span>
+            <span class="tech-tag">Resemblyzer</span>
+            <span class="tech-tag">pyttsx3</span>
+            <span class="tech-tag">pyaudio</span>
+            <span class="tech-tag">rumps</span>
+            <span class="tech-tag">AppleScript</span>
+            <span class="tech-tag">pynput</span>
+            <span class="tech-tag">macOS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <div>
+        <p class="section-label" style="margin-bottom:2rem;">How it was built</p>
+        <ul class="timeline">
+          <li>
+            <div class="timeline-label">Phase 1 — Foundation</div>
+            <div class="timeline-text">Wake word detection, basic voice commands, app open/close, volume and brightness control, Pomodoro timer. The core loop that makes Astra feel real.</div>
+          </li>
+          <li>
+            <div class="timeline-label">Phase 2 — Intelligence</div>
+            <div class="timeline-text">Gemini AI integration for natural language understanding. Spotify full state machine, workspace modes, menu bar app, WhatsApp and iMessage automation, four voice profiles.</div>
+          </li>
+          <li>
+            <div class="timeline-label">Phase 3 — Memory & Search</div>
+            <div class="timeline-text">Persistent memory across sessions, live web search with Gemini grounding, conversation context so follow-up questions work naturally, voice authentication with speaker embeddings.</div>
+          </li>
+          <li>
+            <div class="timeline-label">Phase 4 — This Website</div>
+            <div class="timeline-text">Open sourced and released so others can use and build on Astra. Documentation, setup guide, and a proper home on the web.</div>
+          </li>
+          <li>
+            <div class="timeline-label">Coming Next</div>
+            <div class="timeline-text">Windows and Android support, custom wake word training, and a proper .app bundle for macOS so installation is a single double-click.</div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built by <a href="about.html">Ishant</a> · <a href="https://github.com/mysticnight18/astra-ai-assistant" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/ishant-jain-23a644255/" target="_blank">LinkedIn</a></p>
+    <p style="margin-top:0.5rem;font-size:0.78rem;">Astra is open source and free to use.</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
